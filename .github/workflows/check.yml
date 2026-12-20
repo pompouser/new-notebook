@@ -9,7 +9,7 @@ jobs:
       automatic_terms: true
       shard_mode: shared
       publish_results: true
-      send_email: true
+      send_email: false
       caller_holds_lock: true
     secrets: inherit
     permissions:
